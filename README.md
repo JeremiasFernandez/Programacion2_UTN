@@ -26,4 +26,3 @@ Esta sección se centra en la implementación de lógica mediante métodos de cl
 
 ---
 *Este proyecto es parte de mi formación profesional y un paso hacia un cambio productivo en mi carrera técnica [1].*
-¿Por qué te ayuda este README?
